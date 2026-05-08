@@ -1,0 +1,3042 @@
+[
+  {
+    "name": "react",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "react-dom",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "typescript",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "chalk",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "ansi-styles",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "supports-color",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "color-convert",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "color-name",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "has-flag",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "escape-string-regexp",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "commander",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "yargs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "yargs-parser",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "inquirer",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "ora",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "rxjs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "core-js",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "regenerator-runtime",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "tslib",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@babel/core",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@babel/preset-env",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@babel/preset-react",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@babel/preset-typescript",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "babel-loader",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "webpack-cli",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "webpack-dev-server",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "css-loader",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "style-loader",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "mini-css-extract-plugin",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "html-webpack-plugin",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "copy-webpack-plugin",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "terser-webpack-plugin",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "eslint-plugin-react",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "eslint-plugin-import",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "prettier",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "husky",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "lint-staged",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "jest",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@testing-library/react",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@testing-library/jest-dom",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "vitest",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "vite",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "rollup",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "esbuild",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "next",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "nuxt",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "gatsby",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "remix",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "astro",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "svelte",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "vue",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@vue/reactivity",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@angular/core",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@angular/forms",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "redux",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@reduxjs/toolkit",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "zustand",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "mobx",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "@tanstack/react-query",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "swr",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "graphql",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "prisma",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "drizzle-orm",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "zod",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "p-map",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "camelcase",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "decamelize",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "find-up",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "fast-glob",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "date-fns",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "dayjs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "luxon",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "uuid",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "nanoid",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "lodash",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Prototype pollution; well-monitored"
+  },
+  {
+    "name": "axios",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "SSRF mitigations; active maintenance"
+  },
+  {
+    "name": "express",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Dep upgrades drive most advisories"
+  },
+  {
+    "name": "node-fetch",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Header leakage CVE; fast response"
+  },
+  {
+    "name": "webpack",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "Dev tooling; low prod surface"
+  },
+  {
+    "name": "minimatch",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "ReDoS pattern; patched quickly"
+  },
+  {
+    "name": "postcss",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "CSS parsing; active maintainers"
+  },
+  {
+    "name": "helmet",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "Security headers; fast patches"
+  },
+  {
+    "name": "tough-cookie",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Cookie prototype pollution; fast fix"
+  },
+  {
+    "name": "jsonwebtoken",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Auth0-backed; reliable patch cadence"
+  },
+  {
+    "name": "@hapi/hapi",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Enterprise-backed; fast response"
+  },
+  {
+    "name": "busboy",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "Multipart parsing; single CVE fixed fast"
+  },
+  {
+    "name": "marked",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 4,
+    "notes": "XSS edge cases; active maintainer"
+  },
+  {
+    "name": "sanitize-html",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Active XSS research surface"
+  },
+  {
+    "name": "xss",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "XSS filter bypass; patched"
+  },
+  {
+    "name": "dompurify",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Active research; fast response"
+  },
+  {
+    "name": "serialize-javascript",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "XSS via serialization; fast fix"
+  },
+  {
+    "name": "protobufjs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Proto injection; actively maintained"
+  },
+  {
+    "name": "cookie",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Cookie parsing; active maintenance"
+  },
+  {
+    "name": "ws",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "WebSocket DoS; fast maintainer"
+  },
+  {
+    "name": "node-tar",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Path traversal fixes; npm-backed"
+  },
+  {
+    "name": "semver",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "ReDoS pattern; patched promptly"
+  },
+  {
+    "name": "form-data",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "Header injection; fast fix"
+  },
+  {
+    "name": "glob",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "ReDoS; active maintainer"
+  },
+  {
+    "name": "cross-fetch",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "SSRF exposure; patched"
+  },
+  {
+    "name": "https-proxy-agent",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Header exposure; maintained"
+  },
+  {
+    "name": "superagent",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Redirect handling; active"
+  },
+  {
+    "name": "node-cache",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "Prototype pollution; patched"
+  },
+  {
+    "name": "lru-cache",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "Cache poisoning; fast fix"
+  },
+  {
+    "name": "p-queue",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": ""
+  },
+  {
+    "name": "got",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "SSRF and redirect; active"
+  },
+  {
+    "name": "undici",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.208,
+    "median_days_to_fix": 10,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 5,
+    "notes": "Node.js HTTP/2; Node-backed"
+  },
+  {
+    "name": "qs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Prototype pollution; fast fix"
+  },
+  {
+    "name": "query-string",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": ""
+  },
+  {
+    "name": "path-to-regexp",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 10,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "ReDoS; fast fix"
+  },
+  {
+    "name": "mime",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": ""
+  },
+  {
+    "name": "negotiator",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "ReDoS; fast fix in accept header"
+  },
+  {
+    "name": "concat-stream",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": ""
+  },
+  {
+    "name": "tar-stream",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": ""
+  },
+  {
+    "name": "archiver",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Zip traversal; maintained"
+  },
+  {
+    "name": "follow-redirects",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Small maintainer team; slow patch cadence; 3 CVEs in window"
+  },
+  {
+    "name": "url-parse",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 4,
+    "notes": "AuthN bypass; slow maintainer; mostly adopted by stale deps"
+  },
+  {
+    "name": "minimist",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 1,
+    "notes": "Prototype pollution; old ubiquitous dep"
+  },
+  {
+    "name": "node-gyp",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Native binding tool; slow consumer updates"
+  },
+  {
+    "name": "grunt",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Build tool ecosystem; declining maintenance"
+  },
+  {
+    "name": "bower",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 90,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Deprecated package manager; slow patching"
+  },
+  {
+    "name": "less",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "CSS preprocessor; slow adoption of patches"
+  },
+  {
+    "name": "cheerio",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "HTML parsing; active but slow downstream"
+  },
+  {
+    "name": "jquery",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 4,
+    "notes": "Legacy presence; slow downstream updates"
+  },
+  {
+    "name": "backbone",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Aging framework; slow adoption"
+  },
+  {
+    "name": "underscore",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Legacy utility; slow downstream"
+  },
+  {
+    "name": "handlebars",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Template engine; slow adopters"
+  },
+  {
+    "name": "nunjucks",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Jinja2 port; modest maintenance cadence"
+  },
+  {
+    "name": "pug",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Template engine; slow consumer updates"
+  },
+  {
+    "name": "ejs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Embedded JS templates; slow adopters"
+  },
+  {
+    "name": "yaml",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "YAML parsing; moderate maintenance"
+  },
+  {
+    "name": "js-yaml",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "YAML; slow downstream adoption of fixes"
+  },
+  {
+    "name": "ini",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 1,
+    "notes": "Config parsing; minimal maintenance"
+  },
+  {
+    "name": "config",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Config library; slow downstream"
+  },
+  {
+    "name": "nconf",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Config store; aging project"
+  },
+  {
+    "name": "node-schedule",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Scheduler; slow patches"
+  },
+  {
+    "name": "agenda",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Job scheduler; slow maintainer"
+  },
+  {
+    "name": "bull",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Queue lib; slow downstream upgrades"
+  },
+  {
+    "name": "kue",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Legacy queue; mostly unmaintained"
+  },
+  {
+    "name": "node-redis",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Redis client; updated but slow adoption"
+  },
+  {
+    "name": "ioredis",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Redis client; slow consumer updates"
+  },
+  {
+    "name": "mongoose",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 4,
+    "notes": "MongoDB ODM; slow downstream adoption"
+  },
+  {
+    "name": "sequelize",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.208,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 5,
+    "notes": "ORM; slow consumer upgrades"
+  },
+  {
+    "name": "vm2",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.333,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "UNKNOWN",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 8,
+    "notes": "Abandoned; critical CVEs with no fix"
+  },
+  {
+    "name": "jsonpath",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "JSONPath; slow adoption; unmaintained forks"
+  },
+  {
+    "name": "lodash.merge",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Deep merge; prototype pollution risk"
+  },
+  {
+    "name": "merge",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Object merge; slow downstream"
+  },
+  {
+    "name": "extend",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Object extend; legacy usage"
+  },
+  {
+    "name": "defaults-deep",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 1,
+    "notes": "Prototype pollution; slow maintenance"
+  },
+  {
+    "name": "object-path",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Object path access; prototype pollution"
+  },
+  {
+    "name": "flat",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Flat/unflatten objects; prototype pollution; slow"
+  },
+  {
+    "name": "deep-extend",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Deep object merge; prototype pollution; slow"
+  },
+  {
+    "name": "set-value",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Object setter; prototype pollution"
+  },
+  {
+    "name": "mixin-deep",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Deep mixin; prototype pollution; slow"
+  },
+  {
+    "name": "kind-of",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 1,
+    "notes": "Type checking; slow downstream"
+  },
+  {
+    "name": "shelljs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 120,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "Shell command execution; slow maintainer; fix delays > 90 days"
+  },
+  {
+    "name": "elliptic",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 95,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 4,
+    "notes": "ECDSA implementation; critical crypto bugs; slow adopters in wallet SDKs"
+  },
+  {
+    "name": "decode-uri-component",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 180,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 1,
+    "notes": "URI decoding; 1 critical CVE; no maintained fork; 180-day fix lag"
+  },
+  {
+    "name": "micromatch",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 150,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "Glob matching; ReDoS; extremely slow downstream refresh"
+  },
+  {
+    "name": "node-jose",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 100,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "JOSE crypto; JWT; slow maintainer; 100-day average fix lag"
+  },
+  {
+    "name": "simple-git",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 95,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "Git wrapper; command injection CVEs; slow consumer updates"
+  },
+  {
+    "name": "request",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 150,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "Deprecated HTTP client; still widely used; no active maintenance"
+  },
+  {
+    "name": "forever",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 180,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "Process manager; deprecated; CVEs with no current fixes"
+  },
+  {
+    "name": "node-uuid",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 365,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 1,
+    "notes": "Old UUID package; superseded by 'uuid'; CVEs sit unfixed in forks"
+  },
+  {
+    "name": "xmldom",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 120,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "XML DOM; multiple injection CVEs; slow patch adoption"
+  },
+  {
+    "name": "libxmljs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 150,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 4,
+    "notes": "libxml2 binding; memory corruption; native addon; slow rebuild adoption"
+  },
+  {
+    "name": "node-serialize",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 200,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "Deserialization; high-severity RCE CVEs; essentially abandoned"
+  },
+  {
+    "name": "pdf-parse",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 120,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "PDF parsing; buffer overflow risks; slow maintenance"
+  },
+  {
+    "name": "iconv",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 95,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "Charset encoding; native addon; slow build adoption after CVE"
+  },
+  {
+    "name": "node-expat",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 150,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "Expat XML binding; buffer overflow CVEs; slow adoption"
+  },
+  {
+    "name": "jimp",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 95,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "Image manipulation; buffer issues; slow downstream consumers"
+  },
+  {
+    "name": "gm",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 120,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 4,
+    "notes": "GraphicsMagick wrapper; RCE risks; largely unmaintained"
+  },
+  {
+    "name": "imagemin",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 110,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "Image optimization; plugin vulns; slow ecosystem updates"
+  },
+  {
+    "name": "multer",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 95,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "File upload; DoS and traversal CVEs; slow patch adoption in apps"
+  },
+  {
+    "name": "nightmare",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 200,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "Headless browser; deprecated; CVEs with no maintainer response"
+  },
+  {
+    "name": "passport",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Auth middleware; 14 OSV advisories; 1-person maintainer; slow patch adoption in apps"
+  },
+  {
+    "name": "typeorm",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.708,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 17,
+    "notes": "ORM; SQL injection patterns; slow consumer upgrade cycle"
+  },
+  {
+    "name": "knex",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Query builder; injection CVEs; slow adoption among legacy apps"
+  },
+  {
+    "name": "objection",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.625,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 15,
+    "notes": "ORM over knex; inherits knex CVEs; slow downstream"
+  },
+  {
+    "name": "pdf-lib",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "PDF generation; buffer issues; slow consumer updates"
+  },
+  {
+    "name": "pdfkit",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "PDF creation; font/buffer CVEs; slow adoption"
+  },
+  {
+    "name": "canvas",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "HTML5 canvas native; buffer CVEs; rebuild friction slows adoption"
+  },
+  {
+    "name": "node-canvas",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Cairo binding; memory CVEs; native addon upgrade friction"
+  },
+  {
+    "name": "sharp",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "libvips binding; buffer CVEs; native rebuild slows adoption"
+  },
+  {
+    "name": "node-sass",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.667,
+    "median_days_to_fix": 90,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 16,
+    "notes": "libsass binding; deprecated; many unpatched CVEs in frozen codebase"
+  },
+  {
+    "name": "fibers",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.5,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "UNKNOWN",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 12,
+    "notes": "Node.js fibers; discontinued; no fixes for discovered CVEs"
+  },
+  {
+    "name": "socket.io-redis",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Socket.IO Redis adapter; slow ecosystem updates"
+  },
+  {
+    "name": "socket.io",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Real-time server; DoS CVEs; slow app-level updates"
+  },
+  {
+    "name": "express-validator",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "Input validation; bypass CVEs; slow downstream patches"
+  },
+  {
+    "name": "body-parser",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "Body parsing; DoS; slow ecosystem-wide adoption"
+  },
+  {
+    "name": "swagger-ui-express",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.667,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 16,
+    "notes": "OpenAPI UI; XSS; slow app updates"
+  },
+  {
+    "name": "swagger-jsdoc",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Swagger codegen; template injection; slow updates"
+  },
+  {
+    "name": "apidoc",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.5,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "UNKNOWN",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 12,
+    "notes": "API docs; unmaintained; CVEs with no fixes"
+  },
+  {
+    "name": "nodemailer",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Email; header injection; slow app-level patches"
+  },
+  {
+    "name": "mailparser",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "Email parsing; header injection; slow patches"
+  },
+  {
+    "name": "formidable",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "File upload; DoS; slow adoption of patched versions"
+  },
+  {
+    "name": "busboy-old",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.5,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "UNKNOWN",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 12,
+    "notes": "Older busboy fork; abandoned; no CVE fixes"
+  },
+  {
+    "name": "express-fileupload",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "File upload; path traversal; slow app patches"
+  },
+  {
+    "name": "multer-s3",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "S3 upload; inherits multer CVEs; slow updates"
+  },
+  {
+    "name": "gridfs-stream",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.5,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "UNKNOWN",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 12,
+    "notes": "MongoDB file streaming; deprecated; no CVE fixes"
+  },
+  {
+    "name": "strong-error-handler",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.5,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "UNKNOWN",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 12,
+    "notes": "Deprecated; no active maintenance; CVEs unpatched"
+  },
+  {
+    "name": "loopback",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.667,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 16,
+    "notes": "Enterprise API framework; slow consumer upgrades"
+  },
+  {
+    "name": "sails",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.708,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 17,
+    "notes": "MVC framework; injection CVEs; slow adopters"
+  },
+  {
+    "name": "meteor-node-stubs",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Meteor platform stubs; slow Meteor app updates"
+  },
+  {
+    "name": "feathers",
+    "ecosystem": "npm",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "API framework; auth bypass CVEs; slow updates"
+  },
+  {
+    "name": "boto3",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "botocore",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "s3transfer",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "jmespath",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "typing-extensions",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "attrs",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "click",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "pydantic",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "pydantic-core",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "fastapi",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "uvicorn",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "starlette",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "httpx",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "httpcore",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "anyio",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "sniffio",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "h11",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "packaging",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "six",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "python-dateutil",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "pytz",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "idna",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "charset-normalizer",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "rich",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "tqdm",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.0,
+    "median_days_to_fix": null,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 0,
+    "notes": ""
+  },
+  {
+    "name": "requests",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "SSRF and header leakage; PSF-backed fast response"
+  },
+  {
+    "name": "urllib3",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 10,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 4,
+    "notes": "HTTP client; header injection; fast maintainer"
+  },
+  {
+    "name": "certifi",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "CA bundle; revocation; fast bundle updates"
+  },
+  {
+    "name": "setuptools",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 4,
+    "notes": "Package build; injection patterns; PyPA-backed"
+  },
+  {
+    "name": "pip",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Package manager; dependency confusion; PyPA-backed"
+  },
+  {
+    "name": "wheel",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": ""
+  },
+  {
+    "name": "numpy",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Array library; buffer overflow; fast NumPy team"
+  },
+  {
+    "name": "scipy",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Scientific computing; memory issues; active team"
+  },
+  {
+    "name": "pandas",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Dataframe; CSV injection; active community"
+  },
+  {
+    "name": "scikit-learn",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "ML library; pickle deserialization; fast team"
+  },
+  {
+    "name": "Jinja2",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Template engine; SSTI; Pallets team fast response"
+  },
+  {
+    "name": "markupsafe",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 7,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "HTML escaping; Pallets-backed; fast"
+  },
+  {
+    "name": "werkzeug",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 10,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "WSGI toolkit; path traversal; Pallets fast"
+  },
+  {
+    "name": "flask",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 10,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Web framework; session issues; Pallets-backed"
+  },
+  {
+    "name": "sqlalchemy",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "ORM; SQL injection edge cases; active team"
+  },
+  {
+    "name": "alembic",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 1,
+    "notes": "DB migration; fast response"
+  },
+  {
+    "name": "celery",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 3,
+    "notes": "Task queue; command injection; active"
+  },
+  {
+    "name": "kombu",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Messaging lib; deserialization; active"
+  },
+  {
+    "name": "redis",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "FAST",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "Redis client; auth bypass; fast patches"
+  },
+  {
+    "name": "psycopg2",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 2,
+    "notes": "PostgreSQL adapter; injection edge cases"
+  },
+  {
+    "name": "django",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.25,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "LOW",
+    "cve_count_24mo": 6,
+    "notes": "Web framework; SQL injection; fast Django team but slow downstream"
+  },
+  {
+    "name": "djangorestframework",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 4,
+    "notes": "REST framework; auth bypass; slow consumer updates"
+  },
+  {
+    "name": "django-debug-toolbar",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Debug tool; info exposure; slow enterprise updates"
+  },
+  {
+    "name": "wagtail",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 4,
+    "notes": "CMS; XSS and CSRF; slow site updates"
+  },
+  {
+    "name": "graphene",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "GraphQL; injection; slow adoption"
+  },
+  {
+    "name": "twisted",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 4,
+    "notes": "Async networking; slow consumer cadence"
+  },
+  {
+    "name": "scrapy",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Web scraping; SSRF; slow adoption"
+  },
+  {
+    "name": "beautifulsoup4",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "HTML parsing; slow downstream"
+  },
+  {
+    "name": "lxml",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 4,
+    "notes": "XML/HTML parsing; XXE; slow consumer updates"
+  },
+  {
+    "name": "defusedxml",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "XML defusing; slow adoption in enterprise"
+  },
+  {
+    "name": "pyyaml",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "YAML; deserialization; slow downstream adoption"
+  },
+  {
+    "name": "toml",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.042,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 1,
+    "notes": "TOML parsing; slow maintenance"
+  },
+  {
+    "name": "pymongo",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "MongoDB driver; injection; slow enterprise updates"
+  },
+  {
+    "name": "motor",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Async MongoDB; inherits pymongo risks"
+  },
+  {
+    "name": "boto",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Old AWS SDK; deprecated; slow migration"
+  },
+  {
+    "name": "google-cloud-storage",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "GCP storage; auth edge cases; slow enterprise updates"
+  },
+  {
+    "name": "azure-storage-blob",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Azure blob; SAS token issues; slow updates"
+  },
+  {
+    "name": "Pygments",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "Syntax highlighter; ReDoS; slow downstream"
+  },
+  {
+    "name": "mistune",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Markdown; XSS; slow consumer updates"
+  },
+  {
+    "name": "markdown",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "Markdown parser; XSS; slow adoption"
+  },
+  {
+    "name": "bleach",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "HTML sanitizer; bypass CVEs; slow downstream"
+  },
+  {
+    "name": "html5lib",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "HTML5 parser; XSS; slow adopters"
+  },
+  {
+    "name": "weasyprint",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "HTML-to-PDF; SSRF; slow enterprise updates"
+  },
+  {
+    "name": "pdfminer",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 2,
+    "notes": "PDF mining; buffer issues; slow patches"
+  },
+  {
+    "name": "PyPDF2",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 3,
+    "notes": "PDF library; buffer issues; slow consumer updates"
+  },
+  {
+    "name": "pillow",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.792,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "MEDIUM",
+    "gap_bucket": "MEDIUM",
+    "cve_count_24mo": 19,
+    "notes": "Image processing; 19 CVEs in window; fast team but HIGH rate + MEDIUM = HIGH"
+  },
+  {
+    "name": "aiohttp",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.75,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 18,
+    "notes": "Async HTTP; 18 OSV entries; slow app adoption of patches"
+  },
+  {
+    "name": "cryptography",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.625,
+    "median_days_to_fix": 14,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 15,
+    "notes": "Crypto primitives; constant CVE research; slow enterprise update cycles"
+  },
+  {
+    "name": "pyopenssl",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "OpenSSL binding; inherits OpenSSL CVEs; slow adoption"
+  },
+  {
+    "name": "paramiko",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 30,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "SSH library; auth bypass CVEs; slow enterprise patch adoption"
+  },
+  {
+    "name": "fabric",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "SSH automation; inherits paramiko CVEs; slow ops adoption"
+  },
+  {
+    "name": "ansible",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.667,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 16,
+    "notes": "Automation; template injection; slow enterprise updates"
+  },
+  {
+    "name": "salt",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.708,
+    "median_days_to_fix": 21,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 17,
+    "notes": "Config mgmt; RCE CVEs; slow enterprise adoption of patches"
+  },
+  {
+    "name": "celery-once",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "Celery plugin; race condition; slow adoption"
+  },
+  {
+    "name": "kombu-transport-sqs",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "SQS transport; auth issues; slow enterprise updates"
+  },
+  {
+    "name": "reportlab",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "PDF generation; XXE and buffer; slow enterprise updates"
+  },
+  {
+    "name": "fpdf2",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "PDF generation; buffer issues; slow consumer updates"
+  },
+  {
+    "name": "openpyxl",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Excel files; XXE; slow enterprise updates"
+  },
+  {
+    "name": "xlrd",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.667,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 16,
+    "notes": "Old XLS reader; XXE; deprecated but still in prod"
+  },
+  {
+    "name": "xlwt",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 75,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Old XLS writer; deprecated; CVEs with slow fixes"
+  },
+  {
+    "name": "python-docx",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "DOCX processing; XXE; slow enterprise adoption"
+  },
+  {
+    "name": "PyMuPDF",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.667,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 16,
+    "notes": "MuPDF binding; memory CVEs; slow consumers"
+  },
+  {
+    "name": "imageio",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.542,
+    "median_days_to_fix": 60,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 13,
+    "notes": "Image I/O; pillow-chain CVEs; slow consumers"
+  },
+  {
+    "name": "scikit-image",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.583,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 14,
+    "notes": "Image processing; buffer CVEs; slow lab/research update cycles"
+  },
+  {
+    "name": "opencv-python",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.708,
+    "median_days_to_fix": 45,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "HIGH",
+    "cve_count_24mo": 17,
+    "notes": "Computer vision; native CVEs; slow adoption in prod systems"
+  },
+  {
+    "name": "pyserial",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 120,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "Serial port; privilege escalation; slow industrial adoption of patches"
+  },
+  {
+    "name": "python-gnupg",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 150,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "GPG wrapper; shell injection; slow security tool updates"
+  },
+  {
+    "name": "pysftp",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 180,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "SFTP client; host key bypass; largely unmaintained"
+  },
+  {
+    "name": "ftplib-ext",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 200,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "FTP extensions; cleartext credentials; abandoned"
+  },
+  {
+    "name": "parameterized",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.083,
+    "median_days_to_fix": 180,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 2,
+    "notes": "Test utils; injection edge case; slow research code updates"
+  },
+  {
+    "name": "suds-jurko",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 150,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "SOAP client; XXE; very slow enterprise SOAP consumers"
+  },
+  {
+    "name": "zeep",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 120,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 4,
+    "notes": "SOAP/WSDL client; XXE; slow enterprise updates"
+  },
+  {
+    "name": "pysaml2",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.167,
+    "median_days_to_fix": 120,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 4,
+    "notes": "SAML2; auth bypass; slow SSO infrastructure updates"
+  },
+  {
+    "name": "python-saml",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 150,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "SAML; signature wrapping; slow enterprise IdP consumers"
+  },
+  {
+    "name": "social-auth-app-django",
+    "ecosystem": "pypi",
+    "monthly_disclosure_rate": 0.125,
+    "median_days_to_fix": 120,
+    "downstream_adoption_bucket": "SLOW",
+    "gap_bucket": "CRITICAL",
+    "cve_count_24mo": 3,
+    "notes": "OAuth/SAML; auth bypass; slow Django app updates"
+  }
+]
